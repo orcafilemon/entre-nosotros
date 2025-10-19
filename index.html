@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Los mejores chismes de celebridades - Noticias, rumores y todo lo que necesitas saber">
+    <title>Entre Nosotros - Chismes de Celebridades</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🔥 Entre Nosotros</h1>
+            <p class="tagline">Los chismes más calientes del momento</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Carrusel Principal -->
+        <section class="carousel-section" role="region" aria-label="Carrusel de noticias destacadas">
+            <div class="container">
+                <h2 class="section-title">Noticias Destacadas</h2>
+
+                <div class="carousel-wrapper">
+                    <!-- Botón Anterior -->
+                    <button
+                        class="carousel-btn carousel-btn-prev"
+                        aria-label="Noticia anterior"
+                        id="prevBtn">
+                        <span aria-hidden="true">◀</span>
+                    </button>
+
+                    <!-- Contenedor del Carrusel -->
+                    <div class="carousel-container" id="carouselContainer">
+                        <div class="carousel-track" id="carouselTrack" aria-live="polite" aria-atomic="true">
+                            <!-- Slide 1 -->
+                            <article class="carousel-item active" aria-hidden="false">
+                                <img
+                                    src="https://via.placeholder.com/800x500/ff6b9d/ffffff?text=Exclusiva+1"
+                                    alt="Taylor Swift anuncia nueva gira mundial con fechas sorpresa"
+                                    loading="eager">
+                                <div class="carousel-overlay">
+                                    <h3 class="carousel-title">Taylor Swift anuncia nueva gira mundial 🎤</h3>
+                                </div>
+                            </article>
+
+                            <!-- Slide 2 -->
+                            <article class="carousel-item" aria-hidden="true">
+                                <img
+                                    data-src="https://via.placeholder.com/800x500/c44569/ffffff?text=Exclusiva+2"
+                                    alt="Selena Gomez revela nuevo proyecto cinematográfico"
+                                    loading="lazy">
+                                <div class="carousel-overlay">
+                                    <h3 class="carousel-title">Selena Gomez sorprende con nuevo proyecto 🎬</h3>
+                                </div>
+                            </article>
+
+                            <!-- Slide 3 -->
+                            <article class="carousel-item" aria-hidden="true">
+                                <img
+                                    data-src="https://via.placeholder.com/800x500/774fce/ffffff?text=Exclusiva+3"
+                                    alt="Bad Bunny lanza colaboración inesperada con artista sorpresa"
+                                    loading="lazy">
+                                <div class="carousel-overlay">
+                                    <h3 class="carousel-title">Bad Bunny lanza colaboración épica 🔥</h3>
+                                </div>
+                            </article>
+
+                            <!-- Slide 4 -->
+                            <article class="carousel-item" aria-hidden="true">
+                                <img
+                                    data-src="https://via.placeholder.com/800x500/f7b731/ffffff?text=Exclusiva+4"
+                                    alt="Dua Lipa habla sobre su próximo álbum y nuevos sonidos"
+                                    loading="lazy">
+                                <div class="carousel-overlay">
+                                    <h3 class="carousel-title">Dua Lipa habla de su próximo álbum 🎵</h3>
+                                </div>
+                            </article>
+
+                            <!-- Slide 5 -->
+                            <article class="carousel-item" aria-hidden="true">
+                                <img
+                                    data-src="https://via.placeholder.com/800x500/5f27cd/ffffff?text=Exclusiva+5"
+                                    alt="BTS confirma fechas de regreso y nuevo material musical"
+                                    loading="lazy">
+                                <div class="carousel-overlay">
+                                    <h3 class="carousel-title">BTS confirma regreso triunfal 💜</h3>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Botón Siguiente -->
+                    <button
+                        class="carousel-btn carousel-btn-next"
+                        aria-label="Siguiente noticia"
+                        id="nextBtn">
+                        <span aria-hidden="true">▶</span>
+                    </button>
+                </div>
+
+                <!-- Indicadores -->
+                <div class="carousel-indicators" role="navigation" aria-label="Indicadores de noticias">
+                    <span class="indicator active" data-slide="0" aria-label="Ir a noticia 1" role="button" tabindex="0"></span>
+                    <span class="indicator" data-slide="1" aria-label="Ir a noticia 2" role="button" tabindex="0"></span>
+                    <span class="indicator" data-slide="2" aria-label="Ir a noticia 3" role="button" tabindex="0"></span>
+                    <span class="indicator" data-slide="3" aria-label="Ir a noticia 4" role="button" tabindex="0"></span>
+                    <span class="indicator" data-slide="4" aria-label="Ir a noticia 5" role="button" tabindex="0"></span>
+                </div>
+
+                <!-- Contador -->
+                <div class="carousel-counter" aria-live="polite">
+                    <span id="currentSlide">1</span> / <span id="totalSlides">5</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Barra de Categorías -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Explora por Celebridad</h2>
+
+                <div class="categories-grid">
+                    <!-- Categoría 1 -->
+                    <button class="category-btn category-purple" aria-label="Ver chismes de Justin Bieber">
+                        <img
+                            src="https://via.placeholder.com/80x80/8b5cf6/ffffff?text=JB"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">JUSTIN BIEBER</span>
+                    </button>
+
+                    <!-- Categoría 2 -->
+                    <button class="category-btn category-blue" aria-label="Ver chismes de Kylie Jenner">
+                        <img
+                            src="https://via.placeholder.com/80x80/3b82f6/ffffff?text=KJ"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">KYLIE JENNER</span>
+                    </button>
+
+                    <!-- Categoría 3 -->
+                    <button class="category-btn category-green" aria-label="Ver chismes de Ariana Grande">
+                        <img
+                            src="https://via.placeholder.com/80x80/10b981/ffffff?text=AG"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">ARIANA GRANDE</span>
+                    </button>
+
+                    <!-- Categoría 4 -->
+                    <button class="category-btn category-orange" aria-label="Ver chismes de The Weeknd">
+                        <img
+                            src="https://via.placeholder.com/80x80/f97316/ffffff?text=TW"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">THE WEEKND</span>
+                    </button>
+
+                    <!-- Categoría 5 -->
+                    <button class="category-btn category-red" aria-label="Ver chismes de Billie Eilish">
+                        <img
+                            src="https://via.placeholder.com/80x80/ef4444/ffffff?text=BE"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">BILLIE EILISH</span>
+                    </button>
+
+                    <!-- Categoría 6 -->
+                    <button class="category-btn category-yellow" aria-label="Ver chismes de Shakira">
+                        <img
+                            src="https://via.placeholder.com/80x80/eab308/ffffff?text=SK"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">SHAKIRA</span>
+                    </button>
+
+                    <!-- Categoría 7 -->
+                    <button class="category-btn category-pink" aria-label="Ver chismes de Rosalía">
+                        <img
+                            src="https://via.placeholder.com/80x80/ec4899/ffffff?text=RS"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">ROSALÍA</span>
+                    </button>
+
+                    <!-- Categoría 8 -->
+                    <button class="category-btn category-indigo" aria-label="Ver chismes de Harry Styles">
+                        <img
+                            src="https://via.placeholder.com/80x80/6366f1/ffffff?text=HS"
+                            alt=""
+                            class="category-icon"
+                            aria-hidden="true">
+                        <span class="category-name">HARRY STYLES</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Entre Nosotros - Los mejores chismes de celebridades</p>
+            <p class="footer-disclaimer">Contenido de entretenimiento. Todas las imágenes son placeholders.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
